@@ -1,0 +1,23 @@
+{
+  "companySlug": "example",
+  "name": "simple",
+  "title": "Simple Echo Graph",
+  "description": "Basic conversational graph that echoes user input",
+  "detailedDescription": "A minimal example graph that demonstrates the core SDK functionality. Echoes user messages with a friendly greeting.",
+  "category": "example",
+  "author": "Flutch Team",
+  "tags": ["example", "simple", "echo"],
+  "versioning": {
+    "strategy": "semver",
+    "defaultVersion": "1.0.0",
+    "supportedVersions": ["1.0.0"]
+  },
+  "versions": {
+    "1.0.0": {
+      "status": "stable",
+      "releaseDate": "2025-11-03",
+      "isActive": true,
+      "visibility": "public"
+    }
+  }
+}
